@@ -7,8 +7,8 @@ plugins {
 }
 
 object PublicSdkConfig{
-    const val kitVersionName = "1.1.6"
-    const val libVersionName = "1.1.6"
+    const val kitVersionName = "1.1.7"
+    const val libVersionName = "1.1.7"
 }
 
 android {
@@ -69,7 +69,9 @@ dependencies {
     implementation("io.agora.rtc:full-screen-sharing:${agoraSdkVersion}")
     implementation("io.agora.rtc:screen-capture:${agoraSdkVersion}")
 
-    implementation("com.github.netless-io:fastboard-android:1.3.4")
+    implementation("com.github.netless-io:fastboard-android:1.3.4") {
+        exclude(group = "com.github.agorabuilder", module = "fpa")
+    }
 
     implementation("com.google.code.gson:gson:2.11.0")
     implementation("com.github.bumptech.glide:glide:4.12.0")
