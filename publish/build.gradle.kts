@@ -7,8 +7,8 @@ plugins {
 }
 
 object PublicSdkConfig{
-    const val kitVersionName = "1.1.7"
-    const val libVersionName = "1.1.7"
+    const val kitVersionName = "1.1.8"
+    const val libVersionName = "1.1.8"
 }
 
 android {
@@ -51,14 +51,7 @@ android {
 
 dependencies {
     implementation("androidx.constraintlayout:constraintlayout:2.1.4")
-
-    implementation("androidx.compose.ui:ui:1.6.0")
-    implementation("androidx.compose.ui:ui-tooling-preview:1.6.0")
-    implementation("androidx.compose.material:material:1.6.0")
-    implementation("androidx.compose.material3:material3:1.2.0")
-    implementation("androidx.compose.foundation:foundation:1.6.0")
-    implementation("androidx.compose.animation:animation:1.6.0")
-    implementation("androidx.compose.runtime:runtime:1.6.0")
+    implementation("androidx.recyclerview:recyclerview:1.2.1")
 
     implementation(fileTree("include" to "*.jar", "dir" to "libs"))
     implementation("androidx.appcompat:appcompat:1.4.2")
@@ -76,11 +69,6 @@ dependencies {
     implementation("com.google.code.gson:gson:2.11.0")
     implementation("com.github.bumptech.glide:glide:4.12.0")
     implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.1.0")
-
-    implementation("io.coil-kt:coil-compose:2.4.0")
-
-    implementation("androidx.media3:media3-exoplayer:1.2.1")
-    implementation("androidx.media3:media3-ui:1.2.1")
 
     implementation("com.github.getActivity:Toaster:12.6")
 
