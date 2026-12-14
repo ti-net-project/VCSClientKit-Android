@@ -7,8 +7,8 @@ plugins {
 }
 
 object PublicSdkConfig{
-    const val kitVersionName = "1.1.9"
-    const val libVersionName = "1.1.9"
+    const val kitVersionName = "1.5.10"
+    const val libVersionName = "1.5.10"
 }
 
 android {
